@@ -1,0 +1,17 @@
+{
+  "name": "Control Fitness 2027",
+  "short_name": "Fitness 2027",
+  "start_url": "/Fitness-2027/",
+  "scope": "/Fitness-2027/",
+  "display": "standalone",
+  "background_color": "#0F2E24",
+  "theme_color": "#0F2E24",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
